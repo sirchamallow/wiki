@@ -22,6 +22,7 @@
     * [Electricité](1.-technologie/hardware/electricite/README.md)
       * [Alimentation électriques](1.-technologie/hardware/electricite/alimentation-electriques.md)
       * [Caméra Thermique](1.-technologie/hardware/electricite/camera-thermique.md)
+      * [Chaussure de Sécurité](1.-technologie/hardware/electricite/chaussure-de-securite.md)
       * [Détecteur de câbles](1.-technologie/hardware/electricite/detecteur-de-cables.md)
       * [GMAO](1.-technologie/hardware/electricite/gmao.md)
       * [Multiprise parafoudre](1.-technologie/hardware/electricite/legrand-0-494-30.md)
