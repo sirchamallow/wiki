@@ -337,3 +337,11 @@ SingleFile est disponible pour Chrome, Edge, Firefox et Safari. Il est gratuit e
 
 Accédez, depuis un point unique grâce à Captvty, aux directs et à une multitude d’émissions proposées au rattrapage par différentes chaînes de télévision.
 
+***
+
+## KeePass XC
+
+{% embed url="https://keepassxc.org/" %}
+
+Un gestionnaire mot de passe open-source basée sur KeePass [certifée par l'ANSSI](https://keepassxc.org/#certified-security)
+
