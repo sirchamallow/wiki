@@ -10,7 +10,7 @@ layout:
   tableOfContents:
     visible: true
   outline:
-    visible: false
+    visible: true
   pagination:
     visible: true
   metadata:
@@ -25,17 +25,21 @@ layout:
 
 # Cross-platform
 
-### Informations
+{% hint style="info" %}
+La liste ci-dessous sont pour la plupart des logiciels open-source. Certains sont gratuit et d'autres payants.
+{% endhint %}
 
-La liste ci-dessous sont tous des logiciels open-source.&#x20;
+{% hint style="warning" %}
+Page en cours de modification. Retour à la normale le 03/12/2026
+{% endhint %}
 
-Certains sont gratuit et d'autres payants.
+## Terminal
 
-### Warp
-
-Terminal nouvelle génération
+### Warp.dev
 
 {% embed url="https://www.warp.dev/download" %}
+
+Terminal nouvelle génération
 
 #### Thème
 
@@ -43,11 +47,13 @@ Terminal nouvelle génération
 
 ***
 
+## IDE
+
 ### VScode
 
-IDE pour le dev
-
 {% embed url="https://code.visualstudio.com/Download" %}
+
+Un IDE que j'aime beaucoup
 
 #### Thème
 
@@ -59,6 +65,8 @@ IDE pour le dev
 
 ***
 
+## Intelligence Artificielle
+
 ### Ollama
 
 Utiliser des modèles LLM en local sur votre machine
@@ -66,6 +74,8 @@ Utiliser des modèles LLM en local sur votre machine
 {% embed url="https://ollama.com/download" %}
 
 ***
+
+## Bureautique
 
 ### Libre Office
 
@@ -95,6 +105,8 @@ Alternative open-source à Microsoft Office + version cloud
 
 ***
 
+## Utilitaires
+
 ### Spacedrive
 
 Gestionnaire de fichiers
@@ -112,6 +124,8 @@ Un utilitaire de visualisation d'espace disque
 {% embed url="https://github.com/adileo/squirreldisk" %}
 
 ***
+
+## Multimédia
 
 ### VLC Media Player
 
@@ -137,19 +151,17 @@ Un outil open-source pour les démos, les visites guidées et les vidéos de pro
 
 ***
 
-### Firefox Developer Edition
+## Navigateur Web
 
-Navigateur web
+### Firefox Developer Edition
 
 {% embed url="https://www.firefox.com/fr/download/all/" %}
 
-***
-
 ### Vivaldi
 
-Navigateur web Européen basée sur Chrome
-
 {% embed url="https://vivaldi.com/fr/download/" %}
+
+Navigateur web Européen basée sur Chrome.
 
 ***
 
