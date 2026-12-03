@@ -1,3 +1,7 @@
+---
+icon: key
+---
+
 # Clés normalisées
 
 ## Clé universelle pour armoires de commande, 2 croix, 00 11 01 <a href="#title" id="title"></a>
