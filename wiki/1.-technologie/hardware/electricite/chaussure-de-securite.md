@@ -1,4 +1,8 @@
-# Chaussure de Sécurité
+---
+icon: shoe
+---
+
+# Chaussure de sécurité
 
 ## S.24
 
