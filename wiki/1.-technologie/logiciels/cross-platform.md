@@ -29,10 +29,6 @@ layout:
 La liste ci-dessous sont pour la plupart des logiciels open-source. Certains sont gratuit et d'autres payants.
 {% endhint %}
 
-{% hint style="warning" %}
-Page en cours de modification. Retour à la normale le 03/12/2026
-{% endhint %}
-
 ## Terminal
 
 ### Warp.dev
@@ -41,7 +37,7 @@ Page en cours de modification. Retour à la normale le 03/12/2026
 
 Terminal nouvelle génération
 
-#### Thème
+**Thème**
 
 {% embed url="https://github.com/catppuccin/vscode" %}
 
@@ -62,6 +58,14 @@ Un IDE que j'aime beaucoup
 #### Icones
 
 {% embed url="https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc-icons" %}
+
+***
+
+### SmoothCSV
+
+{% embed url="https://smoothcsv.com/fr" %}
+
+Un éditeur de fichier CSV multiplateformes, léger, sans avoir besoin de droits administrateurs pour le lancer
 
 ***
 
@@ -105,7 +109,15 @@ Alternative open-source à Microsoft Office + version cloud
 
 ***
 
-## Utilitaires
+### Trilium Notes
+
+{% embed url="https://triliumnotes.org/" %}
+
+Logiciel de prise de prise de notes open-source et hiérarchique, conçue pour créer et gérer de vastes bases de connaissances personnelles&#x20;
+
+***
+
+## Fichiers
 
 ### Spacedrive
 
@@ -135,19 +147,27 @@ Lecture de fichiers audio & vidéo
 
 ***
 
-### RustDesk
+### MagicPods
 
-Le logiciel d'accès et de support à distance open-source rapide
+{% embed url="https://magicpods.app/" %}
 
-{% embed url="https://github.com/rustdesk/rustdesk/releases" %}
+Une application conçue pour offrir une expérience similaire à celle d'un iPhone ou d'un Mac lors de l'utilisation d'AirPods (ainsi que d'autres écouteurs Bluetooth comme les Beats ou Galaxy Buds) sur des ordinateurs sous Windows ou Linux
 
 ***
 
-### Recordly
+### PocketCasts
 
-Un outil open-source pour les démos, les visites guidées et les vidéos de produits. Il inclut un zoom automatique intégré, un curseur fluide et bien plus encore.
+{% embed url="https://pocketcasts.com/" %}
 
-{% embed url="https://recordly.dev/" %}
+Logiciel d'écoute de Podcasts (Android, iOS, Web)
+
+***
+
+### Captvty
+
+{% embed url="https://captvty.fr" %}
+
+Accédez, depuis un point unique grâce à Captvty, aux directs et à une multitude d’émissions proposées au rattrapage par différentes chaînes de télévision.
 
 ***
 
@@ -165,69 +185,13 @@ Navigateur web Européen basée sur Chrome.
 
 ***
 
-### PeaZip
-
-Logiciel de compression
-
-{% embed url="https://peazip.github.io/" %}
-
-***
-
 ## Proton
 
-#### Proton Mail
-
-Client mail chiffré & open-source
-
-{% embed url="https://proton.me/mail/download" %}
-
-#### Proton Pass
-
-Gestionnaire de mot de passe chiffré & open-source
-
-{% embed url="https://proton.me/pass/download" %}
-
-#### Proton VPN
-
-Logiciel de VPN chiffré & open-source
-
-{% embed url="https://protonvpn.com/download" %}
-
-#### Proton Calendar
-
-Logiciel de calendrier chiffré & open-source
-
-{% embed url="https://proton.me/calendar/download" %}
-
-#### Proton Meet
-
-Logiciel de vidéoconférence chiffré & open-source
-
-{% embed url="https://proton.me/meet/download" %}
-
-#### Proton Drive
-
-Logiciel de stockage chiffré & open-source
-
-{% embed url="https://proton.me/drive/download" %}
+<table><thead><tr><th width="144">Logiciel</th><th width="289">Lien</th><th>Description</th></tr></thead><tbody><tr><td>Proton Calendar</td><td><a href="https://proton.me/calendar/download">https://proton.me/calendar/download</a></td><td>Logiciel de calendrier chiffré et open source</td></tr><tr><td>Proton Drive</td><td><a href="https://proton.me/drive/download">https://proton.me/drive/download</a></td><td>Logiciel de stockage chiffré et open source</td></tr><tr><td>Proton Mail</td><td><a href="https://proton.me/mail/download">https://proton.me/mail/download</a></td><td>Client de messagerie chiffré et open source</td></tr><tr><td>Proton Meet</td><td><a href="https://proton.me/meet/download">https://proton.me/meet/download</a></td><td>Logiciel de visioconférence chiffré et open source</td></tr><tr><td>Proton Pass</td><td><a href="https://proton.me/pass/download">https://proton.me/pass/download</a></td><td>Gestionnaire de mots de passe chiffré et open source</td></tr><tr><td>Proton VPN</td><td><a href="https://protonvpn.com/download">https://protonvpn.com/download</a></td><td>Logiciel de VPN chiffré et open source</td></tr><tr><td>Standard Notes</td><td><a href="https://standardnotes.com/">https://standardnotes.com/</a></td><td>Logiciel de prise de notes chiffr</td></tr></tbody></table>
 
 ***
 
-### Standard Notes
-
-{% embed url="https://standardnotes.com/" %}
-
-Logiciel de prise de notes chiffré & open-source
-
-***
-
-### Trilium Notes
-
-{% embed url="https://triliumnotes.org/" %}
-
-Logiciel de prise de prise de notes open-source et hiérarchique, conçue pour créer et gérer de vastes bases de connaissances personnelles&#x20;
-
-***
+## Internet
 
 ### Feedbin
 
@@ -253,45 +217,45 @@ Alternative à Google Photos
 
 ***
 
-### Flameshot
-
-{% embed url="https://flameshot.org" %}
-
-Logiciel de capture d'écrans
-
-***
-
-### PocketCasts
-
-{% embed url="https://pocketcasts.com/" %}
-
-Logiciel d'écoute de Podcasts (Android, iOS, Web)
-
-***
-
-### SmoothCSV
-
-{% embed url="https://smoothcsv.com/fr" %}
-
-Un éditeur de fichier CSV multiplateformes, léger, sans avoir besoin de droits administrateurs pour le lancer
-
-***
-
 ### Thunderbird
 
 {% embed url="https://www.thunderbird.net/fr/" %}
 
 ***
 
+## Utilitaires
+
+### KeePass XC
+
+{% embed url="https://keepassxc.org/" %}
+
+Un gestionnaire mot de passe open-source basée sur KeePass [certifée par l'ANSSI](https://keepassxc.org/#certified-security)
+
 ### AB Dowload Manager
 
 {% embed url="https://abdownloadmanager.com/" %}
 
-Télécharger facilement des fichiers. Mettre en pause, accéler le téléchargement etc.
+Télécharger facilement des fichiers. Mettre en pause, accéléré le téléchargement etc.
 
 ***
 
-## Scrcpy
+### RustDesk
+
+Le logiciel d'accès et de support à distance open-source rapide
+
+{% embed url="https://github.com/rustdesk/rustdesk/releases" %}
+
+***
+
+### Recordly
+
+Un outil open-source pour les démos, les visites guidées et les vidéos de produits. Il inclut un zoom automatique intégré, un curseur fluide et bien plus encore.
+
+{% embed url="https://recordly.dev/" %}
+
+***
+
+### Scrcpy
 
 {% embed url="https://github.com/Genymobile/scrcpy" %}
 
@@ -311,25 +275,15 @@ Alt + P                 # Allumer ou éteindre l’écran du smartphone
 
 ***
 
-## Snitch
+### Flameshot
 
-{% embed url="https://github.com/aixisstudio/Snitch" %}
+{% embed url="https://flameshot.org" %}
 
-**Snitch** est un visualiseur de trafic réseau en temps réel. Voyez chaque connexion que votre ordinateur établit — à qui il parle, où se trouvent les serveurs, et quelle application est responsable.\
-\
-Le principe : voir en direct chaque connexion de votre machine (destination, pays, application responsable) sur un graphe et une carte du monde, et pouvoir la bloquer. Il détecte aussi des comportements louches comme les scans de ports, le beaconing ou le tunnel DNS. Tout est local, sans compte, sans cloud, sans télémétrie. Les règles de blocage passent par le pare-feu natif de l’OS
+Logiciel de capture d'écrans
 
 ***
 
-## MagicPods
-
-{% embed url="https://magicpods.app/" %}
-
-Une application conçue pour offrir une expérience similaire à celle d'un iPhone ou d'un Mac lors de l'utilisation d'AirPods (ainsi que d'autres écouteurs Bluetooth comme les Beats ou Galaxy Buds) sur des ordinateurs sous Windows ou Linux
-
-***
-
-## SingleFile
+### SingleFile
 
 {% embed url="https://www.getsinglefile.com/" %}
 
@@ -343,17 +297,36 @@ SingleFile est disponible pour Chrome, Edge, Firefox et Safari. Il est gratuit e
 
 ***
 
-## Captvty
+### RustDesk
 
-{% embed url="https://captvty.fr" %}
+Le logiciel d'accès et de support à distance open-source rapide
 
-Accédez, depuis un point unique grâce à Captvty, aux directs et à une multitude d’émissions proposées au rattrapage par différentes chaînes de télévision.
+{% embed url="https://github.com/rustdesk/rustdesk/releases" %}
 
 ***
 
-## KeePass XC
+### Recordly
 
-{% embed url="https://keepassxc.org/" %}
+Un outil open-source pour les démos, les visites guidées et les vidéos de produits. Il inclut un zoom automatique intégré, un curseur fluide et bien plus encore.
 
-Un gestionnaire mot de passe open-source basée sur KeePass [certifée par l'ANSSI](https://keepassxc.org/#certified-security)
+{% embed url="https://recordly.dev/" %}
 
+***
+
+### PeaZip
+
+{% embed url="https://peazip.github.io/" %}
+
+Logiciel de compression
+
+***
+
+## Réseaux
+
+### Snitch
+
+{% embed url="https://github.com/aixisstudio/Snitch" %}
+
+**Snitch** est un visualiseur de trafic réseau en temps réel. Voyez chaque connexion que votre ordinateur établit — à qui il parle, où se trouvent les serveurs, et quelle application est responsable.\
+\
+Le principe : voir en direct chaque connexion de votre machine (destination, pays, application responsable) sur un graphe et une carte du monde, et pouvoir la bloquer. Il détecte aussi des comportements louches comme les scans de ports, le beaconing ou le tunnel DNS. Tout est local, sans compte, sans cloud, sans télémétrie. Les règles de blocage passent par le pare-feu natif de l’OS
