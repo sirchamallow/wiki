@@ -13,3 +13,4 @@ icon: donut
 
 {% embed url="https://www.canva.com/fr_fr/" %}
 
+{% embed url="https://ui.nuxt.com/" %}
