@@ -252,6 +252,7 @@
     * [Jeux Google](5.-loisirs/jeux-video/jeux-google.md)
     * [Emulateur](5.-loisirs/jeux-video/emulateur.md)
     * [Launcher PC](5.-loisirs/jeux-video/launcher-pc.md)
+  * [Streaming](5.-loisirs/streaming.md)
   * [Mobilité](5.-loisirs/mobilite/README.md)
     * [Trottinette Électrique](5.-loisirs/mobilite/mobilite.md)
     * [Accessoires](5.-loisirs/mobilite/accessoires.md)
