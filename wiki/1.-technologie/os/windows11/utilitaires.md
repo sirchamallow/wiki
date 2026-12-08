@@ -62,11 +62,20 @@ Un gestionnaire de tâches moderne
 
 ***
 
-## Files
+## Explorateur de Fichiers
+
+### Files
 
 {% embed url="https://files.community/" %}
 
-Un gestionnaire de fichiers moderne
+Un gestionnaire de fichiers moderne et open-source
+
+### Arke
+
+{% embed url="https://github.com/Koimsurai/Arke" %}
+
+Un explorateur de fichiers open-source qui ne se fige jamais.\
+Rendu par GPU, écrit en Rust, un seul petit exe.
 
 ***
 
