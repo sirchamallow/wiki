@@ -164,3 +164,10 @@ Checkmk est une solution de supervision (monitoring) open-source et professionne
 
 ChirpStack est un serveur réseau LoRaWAN open source permettant de déployer des réseaux LoRaWAN. Il offre une interface web pour la gestion des passerelles, des appareils et des locataires, ainsi que des intégrations natives avec les principaux fournisseurs de cloud, bases de données et services couramment utilisés pour la gestion des données des appareils. De plus, ChirpStack expose une API basée sur gRPC qui peut être utilisée pour intégrer ou étendre ses fonctionnalités.
 
+***
+
+## LinuxServer
+
+Des images/config Docker prête clé-en-main
+
+{% embed url="https://www.linuxserver.io/our-images" %}
