@@ -121,19 +121,25 @@ Logiciel de prise de prise de notes open-source et hiérarchique, conçue pour c
 
 ### Spacedrive
 
-Gestionnaire de fichiers
-
 {% embed url="https://www.spacedrive.com/" %}
+
+Gestionnaire de fichiers
 
 ***
 
 ### SquirrelDisk
 
-Un utilitaire de visualisation d'espace disque
-
 {% embed url="https://www.squirreldisk.com/" %}
 
-{% embed url="https://github.com/adileo/squirreldisk" %}
+Un utilitaire de visualisation d'espace disque
+
+***
+
+### Filee
+
+{% embed url="https://filee.sh/fr/" %}
+
+Convertissez images, PDF, fichiers Word, Excel et PowerPoint, vidéos, musique, livres numériques, archives et bien plus, directement sur votre PC. Maintenez une touche, faites glisser les fichiers et déposez-les sur un format. Aucun envoi en ligne, aucun compte, gratuit et open source.
 
 ***
 

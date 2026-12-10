@@ -287,3 +287,16 @@ Mole. Nettoyez les fichiers inutiles, gérez les apps, lancez la maintenance, an
 {% embed url="https://github.com/microsoft/Procexp-Mac" %}
 
 Sysinternals Process Explorer pour Mac est une implémentation native macOS de l'interface Process Explorer. Elle offre une arborescence des processus en temps réel, l'inspection des modules, des descripteurs et des threads dans le volet inférieur, des propriétés détaillées par processus, des graphiques de performance système, l'inspection de la signature de code et des équivalents macOS pour les flux de travail de Process Explorer.
+
+***
+
+## MacDisk
+
+{% embed url="https://github.com/billcavalieri/macdisk" %}
+
+MacDisk est une application native macOS 26+ qui monte les volumes **Classic HFS (Mac OS Standard)**`.iso` à partir d' `.toast`images disque et les ouvre dans le Finder.
+
+{% hint style="info" %}
+En cas blocage, vous pouvez [consulter le billet de blog](https://www.journaldulapin.com/2026/12/09/macdisk-hfs-macos-27/) du Journal du Lapin
+{% endhint %}
+

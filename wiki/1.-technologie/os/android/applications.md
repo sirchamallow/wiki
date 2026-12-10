@@ -30,3 +30,8 @@ icon: mobile-screen-button
 
 {% embed url="https://newpipe.net/" %}
 
+***
+
+## Meteo
+
+{% embed url="https://github.com/bmaroti9/Overmorrow" %}
