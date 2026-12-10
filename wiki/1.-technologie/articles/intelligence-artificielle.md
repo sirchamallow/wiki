@@ -93,6 +93,8 @@ Une application permettant de convertir automatiquement vos Figma en code
 
 {% embed url="https://ollama.com/" %}
 
+{% embed url="https://github.com/open-webui/open-webui" %}
+
 {% embed url="https://ente.com/ensu/" %}
 
 ***
