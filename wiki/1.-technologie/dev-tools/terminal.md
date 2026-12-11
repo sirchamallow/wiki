@@ -6,6 +6,7 @@ icon: square-terminal
 
 Voir la page Terminal (section Linux)
 
-{% content-ref url="../os/linux/fedora/software/terminal.md" %}
-[terminal.md](../os/linux/fedora/software/terminal.md)
+{% content-ref url="../os/linux/fedora/software/terminal/" %}
+[terminal](../os/linux/fedora/software/terminal/)
 {% endcontent-ref %}
+

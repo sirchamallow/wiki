@@ -7,7 +7,7 @@ icon: rectangle-terminal
 
 ## Shell
 
-#### Vérifier la version du shell
+### Version du shell
 
 ```bash
 bash --version        # Check Bash version
@@ -33,22 +33,21 @@ chsh				                        # Changer le shell de l'utilisateur
 
 {% embed url="https://stefy237.github.io/Mysh/" %}
 
-Mysh, un générateur de config terminal Linux. Vous récupérez un script, et tout est en place. Tout se passe dans lenavigateur. Un gain de temps considérable
+**Mysh**, un générateur de config terminal Linux. Vous récupérez un script, et tout est en place.\
+Tout se passe dans lenavigateur. Un gain de temps considérable
 
 ***
 
-## Zsh
+## ZSH
 
-Comment remplacer Bash par Zsh
-
-**Zsh** (abréviation de **Z Shell**) est un programme shell riche en fonctionnalités pour les systèmes d'exploitation de type Unix (dont Linux est un dérivé) avec de nombreuses fonctionnalités.\
-Il s'agit d'une version étendue du **Bourne Shell (sh).** L'intérêt de _Zsh_ par rapport à la plupart des autres commandes cd, l'extension de chemin récursif et la correction orthographique et la sélection interactive de fichiers et de répertoires.
-
-Zsh se trouvat dans les référentiels Fedora et peut être installé avec la commande dnf suivante.
+{% embed url="https://www.zsh.org/" %}
 
 ```bash
 sudo dnf install zsh # Installer sur Linux (Fedora)
 ```
+
+**Zsh** (abréviation de **Z Shell**) est un programme shell riche en fonctionnalités pour les systèmes d'exploitation de type Unix (dont Linux est un dérivé) avec de nombreuses fonctionnalités.\
+Il s'agit d'une version étendue du **Bourne Shell (sh).** L'intérêt de _Zsh_ par rapport à la plupart des autres commandes cd, l'extension de chemin récursif et la correction orthographique et la sélection interactive de fichiers et de répertoires.
 
 ***
 
