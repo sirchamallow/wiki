@@ -127,6 +127,14 @@ Gestionnaire de fichiers
 
 ***
 
+### Rustyfiles
+
+{% embed url="https://github.com/gelenmedya/rustyfiles" %}
+
+Gestionnaire de fichiers écrit en rust
+
+***
+
 ### SquirrelDisk
 
 {% embed url="https://www.squirreldisk.com/" %}
