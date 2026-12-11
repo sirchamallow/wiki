@@ -13,3 +13,5 @@ Quelques toolbox que j'utilise parfois.
 {% embed url="https://simpleonline.tools/" %}
 
 {% embed url="https://www.bitnesia.com/tools/" %}
+
+{% embed url="https://swissitnavigator.ch/fr/" %}
