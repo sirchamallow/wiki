@@ -82,6 +82,10 @@ Solution open-source de gestion de nom de domaines
 
 MalExt : une liste open source avec près de 7 000 extensions Chrome malveillantes
 
+{% embed url="https://www.kqlsearch.com" %}
+
+Un moteur de recherche de requêtes KQL pour Microsoft Security Endpoint (MDE)
+
 ***
 
 ### CVE
