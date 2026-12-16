@@ -256,7 +256,7 @@
   * [Jeux Vidéo](5.-loisirs/jeux-video/README.md)
     * [Jeux Google](5.-loisirs/jeux-video/jeux-google.md)
     * [Emulateur](5.-loisirs/jeux-video/emulateur.md)
-    * [Jeux Navigateur Web](5.-loisirs/jeux-video/jeux-navigateur-web.md)
+    * [NavGAME](5.-loisirs/jeux-video/navgame.md)
     * [Launcher PC](5.-loisirs/jeux-video/launcher-pc.md)
   * [Streaming](5.-loisirs/streaming.md)
   * [Mobilité](5.-loisirs/mobilite/README.md)

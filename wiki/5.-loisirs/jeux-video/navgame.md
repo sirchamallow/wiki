@@ -1,4 +1,9 @@
-# Jeux Navigateur Web
+---
+description: Jeux jouable depuis votre navigateur web
+icon: keyboard
+---
+
+# NavGAME
 
 ## Portail
 
@@ -23,6 +28,26 @@ Rassemble des tas de jeux rétro jouables en ligne
 {% embed url="https://playclassic.games/" %}
 
 Propose tous ces jeux et plus encore pour PC (DOS & Windows), SNES ou encore Megadrive , directement jouable dans votre navigateur, via des émulateurs.
+
+***
+
+## DOS
+
+### BestDOSGames
+
+{% embed url="https://bestdosgames.com/" %}
+
+***
+
+### DOS Zone
+
+{% embed url="https://dos.zone/" %}
+
+***
+
+### WePlayDOS
+
+{% embed url="https://weplaydos.games/" %}
 
 ***
 
