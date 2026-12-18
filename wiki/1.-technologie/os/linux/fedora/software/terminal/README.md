@@ -231,14 +231,6 @@ sudo cp target/release/dog /usr/local/bin # Copier binaire dans dossier bin
 dog --version                             # Vérifier version de dog
 ```
 
-
-
-Vérifier votre installation en identifiant la version de `dog` installer
-
-```bash
-dog --version # checking the installed version of dog
-```
-
 ***
 
 ## Cyberduck CLI
