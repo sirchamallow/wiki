@@ -11,7 +11,7 @@ Pensez également à consulter [**la page cross-platform du wiki**](../../../../
 
 ## Shell
 
-### Version du shell
+**Version du shell**
 
 ```bash
 bash --version        # Check Bash version
@@ -20,7 +20,7 @@ fish --version        # Check fish version
 gnome-shell --version # Check GNOME version
 ```
 
-### Changer le shell par défaut
+**Changer le shell par défaut**
 
 {% hint style="info" %}
 Pour changer de shell, un utilisateur doit exécuter la commande **chsh** et préciser où se trouve son nouveau shell.
@@ -74,22 +74,19 @@ curl -L https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh | 
 
 Une fois "Oh My Zsh" d'installé, il suffit de redémarrer ZSH pour prendre en compte les changements. (CTRL + D puis "zsh")
 
-{% embed url="https://www.it-connect.fr/passer-de-bash-a-zsh/" %}
-
-#### Activer les mise à jour de Oh-My-ZSH
+**Activer les mise à jour de Oh-My-ZSH**
 
 Il est possible de mettre à jour OMZ de deux façons, manuellement ou de façon automatique
 
 ```bash
-omz update # Mise à jour manuel de omz
-```
-
-```shell
+omz update                          # Mise à jour manuel de omz
 zstyle ':omz:update' mode auto	    # Activer mise à jour automatique
 zstyle ':omz:update' mode disabled  # Désactiver mise à jour automatique
 ```
 
-## Thèmes OMZ
+***
+
+### Thèmes OMZ
 
 Il existe plusieurs thèmes pour OMZ, voici comme installer deux d'entre eux (agnoster et powerlevel10K)
 
@@ -97,7 +94,7 @@ Il existe plusieurs thèmes pour OMZ, voici comme installer deux d'entre eux (ag
 La liste complète est thèmes est [disponible ici](https://github.com/robbyrussell/oh-my-zsh/wiki/Themes).
 {% endhint %}
 
-### Agnoster
+**Agnoster**
 
 ```bash
 open ~/.zshrc        # Ouvrir le fichier .zhrc
@@ -105,7 +102,7 @@ ZSH_THEME="agnoster" # Trouver cette ligne ZSH_THEME et ajouter agnoster
 source ~/.zshrc      # Mettre à jour le fichier de config ZSH
 ```
 
-### Powerlevel10K
+**Powerlevel10K**
 
 {% embed url="https://github.com/romkatv/powerlevel10k#oh-my-zsh" %}
 
@@ -117,6 +114,8 @@ open ~/.zshrc                           # Ouvrir le fichier .zhrc
 ZSH_THEME="powerlevel10k/powerlevel10k" # Trouver cette ligne ZSH_THEME et ajouter powerlevel10k
 source ~/.zshrc                         # Mettre à jour le fichier de config ZSH
 ```
+
+***
 
 ### Plugins
 
@@ -201,7 +200,7 @@ dog est un client DNS en ligne de commande comme dig. Il utilise une syntax colo
 
 Sur Fedora, vous pouvez installer dog via Snapcraft ou manuellement
 
-#### Installation via Snap
+**Installation via Snap**
 
 ```bash
 sudo dnf install snapd		            # Enable Snapd
@@ -209,7 +208,7 @@ sudo ln -s /var/lib/snapd/snap /snap  # Enable classic snap support, enter the f
 sudo snap install dog		              # Install dog
 ```
 
-#### Installation manuelle
+**Installation manuelle**
 
 Installer `gcc`, `tar`, et les librairies SSL nécessaire : `libssl` or `openssl`.
 
@@ -287,7 +286,9 @@ sudo yum install duck
 
 ***
 
-## **MTR (**_**My Traceroute**_**)**
+## **MTR**&#x20;
+
+MTR (_My Traceroute_)
 
 {% embed url="https://www.bitwizard.nl/mtr/" %}
 
@@ -312,7 +313,7 @@ Pas facile à prendre en main :D
 </strong><strong>sudo dnf install vim-X11    # VIM vith GUI features
 </strong></code></pre>
 
-### Liste de raccourcis
+**Liste de raccourcis**
 
 `:q!` or `ZQ` - quitter et abandonner les modifications non sauvegardée
 
@@ -320,7 +321,7 @@ Pas facile à prendre en main :D
 Vim Cheatsheet : [https://vim.rtorr.com/lang/fr\_fr](https://vim.rtorr.com/lang/fr_fr)
 {% endhint %}
 
-#### Faire une modification sur un fichier
+**Faire une modification sur un fichier**
 
 1. Rechercher la valeur à modifier : `/<value>`
 2. Faire une insertion : `i`
@@ -328,7 +329,7 @@ Vim Cheatsheet : [https://vim.rtorr.com/lang/fr\_fr](https://vim.rtorr.com/lang/
 4. Quitter la saisie vim : `exit`
 5. Sauvegarder et quitter vim : `:wq`
 
-#### Mouvement du curseur
+**Mouvement du curseur**
 
 * `k` - déplacer le curseur vers le **haut** ⬆️
 * `j` - déplacer le curseur vers le **bas** `⬇️`
@@ -352,7 +353,7 @@ GNU nano permet de lire et d'éditer des fichiers depuis votre terminal mais de 
 sudo dnf install nano # Installer sur Linux (Fedora)
 ```
 
-### Liste de raccourcis
+**Liste de raccourcis**
 
 Toutes les commandes sont préfixées avec soit `^` ou `M`.&#x20;
 
@@ -361,7 +362,7 @@ Toutes les commandes sont préfixées avec soit `^` ou `M`.&#x20;
 
 Par exemple, pour `^J`les commandes signifient que l'appui sur `Ctrl`et `J` en même temps.
 
-#### Sélectionner du texte
+**Sélectionner du texte**
 
 Pour sélectionner du texte, le copier et le coller :
 
@@ -372,7 +373,7 @@ Pour sélectionner du texte, le copier et le coller :
 5. Se déplacer à l'endroit voulu pour le collage,
 6. Coller avec Ctrl+U.
 
-#### Raccourcis utiles
+**Raccourcis utiles**
 
 * `CTRL` + `A` : Permet d’aller au début de la ligne
 * `CTRL` + `E` : Permet d’aller à la fin de la ligne
@@ -395,12 +396,8 @@ Pour sélectionner du texte, le copier et le coller :
 
 Un éditeur de texte en ligne de commande moderne et complet, **sans aucune configuration requise**. Raccourcis clavier familiers, prise en charge de la souris et fonctionnalités dignes d'un IDE : aucune période d'apprentissage nécessaire.
 
-#### Installation
-
-<pre class="language-bash"><code class="lang-bash"><strong>curl -sL $(curl -s https://api.github.com/repos/sinelaw/fresh/releases/latest | grep "browser_download_url.*\.$(uname -m)\.rpm" | cut -d '"' -f 4) -o fresh-editor.rpm &#x26;&#x26; sudo rpm -U fresh-editor.rpm
+<pre class="language-bash"><code class="lang-bash"><strong>curl -sL $(curl -s https://api.github.com/repos/sinelaw/fresh/releases/latest | grep "browser_download_url.*\.$(uname -m)\.rpm" | cut -d '"' -f 4) -o fresh-editor.rpm &#x26;&#x26; sudo rpm -U fresh-editor.rpm # Installer Fresh sur Linux (Fedora)
 </strong></code></pre>
-
-Ou téléchargez le fichier `.deb` manuellement depuis la [page de téléchargement des versions](https://github.com/sinelaw/fresh/releases).
 
 ***
 
@@ -472,7 +469,7 @@ Pour connaitre la liste complète des raccourcis, taper `eza --help`
 sudo dnf install eza  # Installer eza
 ```
 
-### Liste de raccourcis
+**Liste de raccourcis**
 
 <pre class="language-bash"><code class="lang-bash"><strong># La Base
 </strong><strong>eza -l             # Vue liste
@@ -525,7 +522,7 @@ arsenal # Lancer l'application
 `sshx` est une solution pour partager votre terminal en expérience collaborative. Vous pourrez ainsi partager votre terminal aussi facilement qu’un document Google Docs, avec un simple lien.
 
 ```bash
-curl -sSf https://sshx.io/get | sh  # Installer  sshx
+curl -sSf https://sshx.io/get | sh # Installer sshx
 ```
 
 ***
@@ -536,42 +533,25 @@ curl -sSf https://sshx.io/get | sh  # Installer  sshx
 
 **SmokePing** est un logiciel de surveillance réseau qui mesure et affiche graphiquement les temps de latence (temps de réponse) entre une machine et plusieurs autres cibles sur un réseau. Conçu par _Tobi Oetiker_, l'outil est libre et écrit en Perl.
 
-#### Installation
+**Installation**
 
 ```bash
-sudo dnf install smokeping httpd fping rrdtool perl perl-FCGI perl-CGI perl-Config-Grammar
-
-# smokeping : le logiciel
-# httpd : serveur web Apache
-# fping : pour envoyer rapidement des séries de pings
-# rrdtool : gestion des bases de données de séries temporelles
-# perl : le langage de programmation utilisé par SmokePing
-## Modules Perl nécésssaires pour l’exécution des scripts SmokePing :
-## perl-FCGI (FastCGI support)
-## perl-CGI (support CGI)
-## perl-Config-Grammar (parsing de fichier de configuration)
+sudo dnf install smokeping httpd fping rrdtool perl perl-FCGI perl-CGI perl-Config-Grammar # Installer Smokeping
 ```
 
-#### Lancement
+**Lancement**
 
 ```bash
-sudo systemctl enable --now httpd
-sudo systemctl start httpd
-# Activer et Démarrer le serveur web Apache pour afficher l’interface web
-
-sudo systemctl enable --now smokeping
-sudo systemctl start smokeping
-# Activer et lance Smokeping
-
-sudo firewall-cmd --permanent --add-service=http
-sudo firewall-cmd --reload
-# Si le pare-feu est activé, s'assurez que le port 80 (HTTP) est ouvert
-
-xdg-open http://localhost/cgi-bin/smokeping.cgi
-# Ouvre le lien dans ton navigateur et remplace localhost par l'IP de ta machine
+sudo systemctl enable --now httpd                # Activer le serveur web Apache
+sudo systemctl start httpd                       # Démarrer le serveur web Apache
+sudo systemctl enable --now smokeping            # Activer Smokeping
+sudo systemctl start smokeping                   # Lancer Smokeping
+sudo firewall-cmd --permanent --add-service=http # Si le pare-feu est activé, s'assurez que le port 80 (HTTP) est ouvert
+sudo firewall-cmd --reload                       # Relancer le pare-feu 
+xdg-open http://localhost/cgi-bin/smokeping.cgi  # Ouvre le lien dans ton navigateur et remplace localhost par l'IP de ta machine
 ```
 
-#### Configuration
+**Configuration**
 
 Les fichiers de configuration se trouvent dans `/etc/smokeping/config.d/` :
 
@@ -583,18 +563,16 @@ Après une modification, toujours relancer le service
 {% endhint %}
 
 ```bash
-sudo systemctl restart httpd
-# Redémarre le serveur web Apache pour afficher l’interface web
-sudo systemctl restart smokeping
-# Redémarre Smokeping
+sudo systemctl restart httpd     # Redémarre le serveur web Apache
+sudo systemctl restart smokeping # Redémarre Smokeping
 ```
 
 **Conseils utiles**
 
 * Pour sécuriser l’accès web, configure un **virtualhost Apache avec restriction IP** ou un mot de passe
-* Ajoute/modifie les cibles dans `/etc/smokeping/config.d/Targets` pour surveiller d’autres machines ou serveurs.
+* Ajouter/modifier les cibles dans `/etc/smokeping/config.d/Targets` pour surveiller d’autres machines ou serveurs.
 
-Tu devrais voir les graphiques générés par SmokePing après quelques minutes d’activité :)
+Les graphiques générés par SmokePing devraient changer après quelques minutes d’activité :)
 
 ***
 
@@ -643,7 +621,7 @@ Linux exige que la cible soit spécifiée explicitement pour obtenir la version 
 
 Ouvrir un ficher `.csv` depuis le terminal car pourquoi pas après tout
 
-### Liste de raccourcis
+**Liste de raccourcis**
 
 Exécutez le programme `csvlens` en fournissant le nom du fichier CSV :
 
@@ -651,7 +629,7 @@ Exécutez le programme `csvlens` en fournissant le nom du fichier CSV :
 csvlens <filename>
 ```
 
-#### Raccourcis clavier
+**Raccourcis clavier**
 
 <table data-header-hidden><thead><tr><th width="222">Clé</th><th>Action</th></tr></thead><tbody><tr><td><strong>Raccourci</strong></td><td><strong>Action</strong></td></tr><tr><td><code>hjkl</code> (ou <code>← ↓ ↑ →</code>)</td><td>Défilez d'une ligne ou d'une colonne dans la direction indiquée.</td></tr><tr><td><code>Ctrl + f</code> (ou <code>Page Down</code>)</td><td>Faites défiler une fenêtre vers le bas</td></tr><tr><td><code>Ctrl + b</code> (ou <code>Page Up</code>)</td><td>Faites défiler d'une fenêtre vers le haut</td></tr><tr><td><code>Ctrl + d</code> (ou <code>d</code>)</td><td>Faites défiler la moitié de la fenêtre vers le bas</td></tr><tr><td><code>Ctrl + u</code> (ou <code>u</code>)</td><td>Faites défiler la moitié de la fenêtre vers le haut</td></tr><tr><td><code>Ctrl + h</code></td><td>Défilez d'une fenêtre vers la gauche</td></tr><tr><td><code>Ctrl + l</code></td><td>Défilez d'une fenêtre vers la droite</td></tr><tr><td><code>Ctrl + ←</code></td><td>Défilez vers la gauche jusqu'à la première colonne</td></tr><tr><td><code>Ctrl + →</code></td><td>Défilez vers la droite jusqu'à la dernière colonne</td></tr><tr><td><code>Ctrl + e</code></td><td>Afficher les lignes marquées sur la sortie standard et quitter</td></tr><tr><td><code>G</code> (ou <code>End</code>)</td><td>Aller en bas</td></tr><tr><td><code>g</code> (ou <code>Home</code>)</td><td>Retour en haut</td></tr><tr><td><code>n</code> (en mode Recherche)</td><td>Passer au résultat suivant</td></tr><tr><td><code>N</code> (en mode Recherche)</td><td>Aller au résultat précédent</td></tr><tr><td><code>TAB</code></td><td>Basculer entre les modes de sélection de lignes, de colonnes ou de cellules</td></tr><tr><td><code>></code></td><td>Augmenter la largeur de la colonne sélectionnée</td></tr><tr><td><code>&#x3C;</code></td><td>Réduire la largeur de la colonne sélectionnée</td></tr><tr><td><code>Shift + ↓</code>(ou <code>J</code>)</td><td>Trier les lignes ou inverser le sens du tri selon la colonne sélectionnée</td></tr><tr><td><code>Ctrl + j</code></td><td>Identique à ce qui précède, mais triez par ordre naturel (par exemple « fichier2 » &#x3C; « fichier10»).</td></tr><tr><td><code>y</code></td><td>Copier la ligne ou la cellule sélectionnée dans le presse-papiers</td></tr><tr><td><code>q</code></td><td>Sortie</td></tr></tbody></table>
 
