@@ -5,6 +5,10 @@ icon: rectangle-terminal
 
 # Terminal
 
+{% hint style="success" %}
+Pensez également à consulter [**la page cross-platform du wiki**](../../../../../logiciels/cross-platform.md), qui liste également des logiciels, outils, utilitaires pour le terminal.&#x20;
+{% endhint %}
+
 ## Shell
 
 ### Version du shell
