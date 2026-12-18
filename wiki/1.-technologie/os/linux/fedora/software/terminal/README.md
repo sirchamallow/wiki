@@ -99,119 +99,54 @@ La liste complète est thèmes est [disponible ici](https://github.com/robbyruss
 
 ### Agnoster
 
-1 - Ouvrir le fichier `.zhrc`
-
 ```bash
-open ~/.zshrc
-```
-
-2 - Changer le thème par défaut
-
-Parcourez votre fichier afin de trouver cette ligne `ZSH_THEME` et ajouter `agnoster`
-
-```bash
-ZSH_THEME="agnoster"
-```
-
-3 - Mettre à jour le fichier de config ZSH
-
-```bash
-source ~/.zshrc
+open ~/.zshrc        # Ouvrir le fichier .zhrc
+ZSH_THEME="agnoster" # Trouver cette ligne ZSH_THEME et ajouter agnoster
+source ~/.zshrc      # Mettre à jour le fichier de config ZSH
 ```
 
 ### Powerlevel10K
 
-Avant de procéder à l'installation du thème **Powerlevel10K**, il est fortement reccomander d'installer la polices d'écriture **Meslo Nerd Font** pour une meilleur confort.
-
-**Pré-requis : Meslo Nerd Font**
-
-1. Télécharger Meslo Nerd Font (fichiers ttf)
-
-* [MesloLGS NF Regular.ttf](https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Regular.ttf)
-* [MesloLGS NF Bold.ttf](https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Bold.ttf)
-* [MesloLGS NF Italic.ttf](https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Italic.ttf)
-* [MesloLGS NF Bold Italic.ttf](https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Bold%20Italic.ttf)
-
-2. Installer les fonts sur votre système
-
-Double-cliquer sur chaque fichier, et cliquer "Install". Cela installera `MesloLGS NF` sur votre système.
-
-3. Définir la police d'écriture dans votre Terminal ou IDE
-
-* **Visual Studio Code**: Ouvrir _Fichiers → Préférences → Paramètres_ (PC) ou _Code → Préférences → Paramètres_ (Mac), et taper `terminal.integrated.fontFamily` dans la barre de recherche présente en haut de l'onglet _Préférences_ et basculer la valeur sur `MesloLGS NF`. Vous pouvez consulter [ce screenshot](https://raw.githubusercontent.com/romkatv/powerlevel10k-media/389133fb8c9a2347929a23702ce3039aacc46c3d/visual-studio-code-font-settings.jpg) pour voir ce que cela doit donner.
-* **GNOME Terminal** / **Tilix** (le terminal par défaut de Fedora): Ouvrir le _Terminal → Préférences_ et sélectionner un profil . Rechercher _Custom font_ sous _Text Appearance_ et sélectionner`MesloLGS NF Regular`
-
-**Installation de Powerlevel10K**
-
-1 - Cloner le répertoire suivant
-
-```bash
-git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k
-```
-
-2 - Ouvrir le fichier .zhrc
-
-```bash
-open ~/.zshrc
-```
-
-3 - Changer le thème par défaut
-
-Parcourez votre fichier afin de trouver cette ligne ZSH\_THEME et ajouter `powerlevel10k`
-
-```bash
-ZSH_THEME="powerlevel10k/powerlevel10k"
-```
-
-4 - Mettre à jour le fichier de config ZSH
-
-```bash
-source ~/.zshrc
-```
-
 {% embed url="https://github.com/romkatv/powerlevel10k#oh-my-zsh" %}
+
+Avant de procéder à l'installation du thème **Powerlevel10K**, il est fortement recommander d'[installer la police d'écriture **Meslo Nerd Font**](https://github.com/romkatv/powerlevel10k?tab=readme-ov-file#meslo-nerd-font-patched-for-powerlevel10k) pour une meilleur confort.
+
+```bash
+git clone --depth=1 https://github.com/romkatv/powerlevel10k.git ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k # Cloner le répertoire
+open ~/.zshrc                           # Ouvrir le fichier .zhrc
+ZSH_THEME="powerlevel10k/powerlevel10k" # Trouver cette ligne ZSH_THEME et ajouter powerlevel10k
+source ~/.zshrc                         # Mettre à jour le fichier de config ZSH
+```
 
 ### Plugins
 
-Voici deux plugins très utile pour OMZ que j'utilise au quotidien :
+Voici deux plugins très utile pour OMZ que j'utilise au quotidien :&#x20;
 
-* [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting/tree/master) : un plugin pour rendre la syntax plus agréable à lire
-* [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) : un plugin de suggestion d'autocomplétion
+Un plugin pour rendre la syntax plus agréable à lire (coloration syntaxique)
 
-**1 -** Pour les installer, cloner ces répertoires dans le dossier plugins de oh-my-zsh. \
-Par défaut celui-ci si trouve ici : `~/.oh-my-zsh/custom/plugins`)
+{% embed url="https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md" %}
+
+un plugin de suggestion d'autocomplétion
+
+{% embed url="https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md" %}
+
+Pour les installer, cloner ces répertoires dans le dossier plugins de oh-my-zsh.&#x20;
+
+{% hint style="info" %}
+Par défaut celui-ci si trouve ici : `~/.oh-my-zsh/custom/plugins`
+{% endhint %}
 
 ```bash
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting  # zsh-syntax-highlighting
 git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions              # zsh-autosuggestions
-```
-
-**2 -** Ouvrir le fichier .zhrc
-
-```bash
-open ~/.zshrc
-```
-
-**3 -** Ajouter vos plugins à ceux existant. \
-Parcourez votre fichier afin de trouver cette ligne plugins=( et remplacer par :&#x20;
-
-```
+open ~/.zshrc                 # Ouvrir le fichier .zhrc
 plugins=(
    git
    zsh-syntax-highlighting
    zsh-autosuggestions
-)
+)                             # Trouver cette ligne plugins=( et ajouter zsh-syntax-highlightin et zsh-autosuggestions
+source ~/.zshrc               # Mettre à jour le fichier de config ZSH
 ```
-
-**3 -** Mettre à jour le fichier de config ZSH
-
-```bash
-source ~/.zshrc
-```
-
-{% embed url="https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md" %}
-
-{% embed url="https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md" %}
 
 ***
 
@@ -236,15 +171,15 @@ L'installation du paquetage .rpm configurera automatiquement le dépôt yum de W
 
 ## TMUX
 
-**tmux** est un multiplexeur de terminaux libre en mode texte. Il permet d'utiliser plusieurs terminaux virtuels dans une seule fenêtre de terminal ou une session sur un terminal distant. tmux peut être détaché d'une session et continuer de fonctionner en arrière-plan, on peut également s'y rattacher plus tard. [Wikipédia](https://fr.wikipedia.org/wiki/Tmux)
+{% embed url="https://tmux.app/" %}
+
+**tmux** est un multiplexeur de terminaux libre en mode texte. Il permet d'utiliser plusieurs terminaux virtuels dans une seule fenêtre de terminal ou une session sur un terminal distant.
 
 ```bash
 sudo dnf -y install tmux # Installer sur Linux (Fedora)
 ```
 
-{% embed url="https://fedoramagazine.org/use-tmux-more-powerful-terminal/" %}
-
-### Liste de raccourcis
+**Liste de raccourcis**
 
 `tmux ls` : voir la liste liste des tmux actifs
 
@@ -252,7 +187,7 @@ sudo dnf -y install tmux # Installer sur Linux (Fedora)
 
 `tmux a -t mysession` : se connecter à votre dernière session qui porte un nom
 
-### Cheatsheet
+**Cheatsheet**
 
 {% embed url="https://tmuxcheatsheet.com/" %}
 
@@ -335,39 +270,6 @@ Vérifier votre installation en identifiant la version de `dog` installer
 
 ```bash
 dog --version # checking the installed version of dog
-```
-
-***
-
-## Doggo
-
-{% embed url="https://github.com/mr-karan/doggo" %}
-
-**doggo** est un client DNS moderne en ligne de commande (comme _dig_ ) écrit en Go. Il affiche les informations de manière claire et concise et prend en charge des protocoles tels que DoH, DoT, DoQ et DNSCrypt. Ce projet est entièrement inspiré de [dog](https://github.com/ogham/dog/) , un programme écrit en Rust. L'auteur y à ajouter quelques fonctionnalités et réécrit en `Go`. D'où le nom `dog`+ `go`=> **doggo** .
-
-#### Installation facile (recommandée)
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/mr-karan/doggo/main/install.sh | sh
-```
-
-#### Gestionnaires de paquets
-
-* Homebrew (MacOS) : `brew install doggo`
-* Winget (Windows) : `winget install doggo`
-
-#### Démarrage rapide
-
-Voici quelques exemples rapides pour vous familiariser :
-
-```bash
-doggo example.com # Simple DNS lookup
-doggo MX github.com @9.9.9.9 # Query MX records using a specific nameserver
-doggo example.com @https://cloudflare-dns.com/dns-query # Use DNS over HTTPS
-doggo example.com --json | jq '.responses[0].answers[].address' # JSON output for scripting
-doggo --reverse 8.8.8.8 --short # Reverse DNS lookup
-doggo example.com --trace # Follow the delegation chain iteratively
-doggo example.com --gp-from Germany,Japan --gp-limit 2 # Using Globalping
 ```
 
 ***
