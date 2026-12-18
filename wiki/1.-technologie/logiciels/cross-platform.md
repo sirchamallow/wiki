@@ -131,7 +131,27 @@ Gestionnaire de fichiers
 
 {% embed url="https://github.com/gelenmedya/rustyfiles" %}
 
-Gestionnaire de fichiers écrit en rust
+Un gestionnaire de fichiers écrit en rust
+
+***
+
+### Yazi
+
+{% embed url="https://yazi-rs.github.io/" %}
+
+<pre class="language-bash"><code class="lang-bash"><strong>sudo dnf copr enable lihaohong/yazi  # Activer le dépot copr/yazi 
+</strong>sudo dnf install yazi                # Installer Yazi
+</code></pre>
+
+Un gestionnaire de fichiers dans le terminal
+
+***
+
+### Superfile
+
+{% embed url="https://superfile.dev/" %}
+
+Un autre gestionnaire de fichiers dans le terminal :)
 
 ***
 

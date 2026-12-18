@@ -714,30 +714,20 @@ Tabiew est une application TUI légère qui permet aux utilisateurs de visualise
 
 ***
 
-## Yazi
-
-{% embed url="https://yazi-rs.github.io/" %}
-
-Un gestionnaire de fichiers dans le terminal
-
-<pre class="language-bash"><code class="lang-bash"><strong>sudo dnf copr enable lihaohong/yazi  # Activer le dépot copr/yazi 
-</strong>sudo dnf install yazi  # Installer Yazi
-</code></pre>
-
-***
-
 ## **dua** (-> _Disk Usage Analyzer_)
 
 {% embed url="https://lib.rs/crates/dua-cli" %}
 
-Un visualiseur d'espace disque moderne dans le terminal
-
-Linux exige que la cible soit spécifiée explicitement pour obtenir la version MUSL.
-
 ```bash
 curl -LSfs https://raw.githubusercontent.com/Byron/dua-cli/master/ci/install.sh | \
-    sh -s -- --git Byron/dua-cli --target x86_64-unknown-linux-musl --crate dua 
+    sh -s -- --git Byron/dua-cli --target x86_64-unknown-linux-musl --crate dua # Installler dua
 ```
+
+Un visualiseur d'espace disque moderne dans le terminal
+
+{% hint style="info" %}
+Linux exige que la cible soit spécifiée explicitement pour obtenir la version MUSL.
+{% endhint %}
 
 ***
 
