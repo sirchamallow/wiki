@@ -118,6 +118,14 @@ Consulter les CVE par Flux RSS et le protocole MCP
 
 ***
 
+## Communauté
+
+{% embed url="https://openssf.org/" %}
+
+{% embed url="https://owasp.org/" %}
+
+{% embed url="https://clusif.fr/" %}
+
 ## Podcast
 
 {% embed url="https://www.nolimitsecu.fr/" %}
