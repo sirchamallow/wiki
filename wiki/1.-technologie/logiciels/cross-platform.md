@@ -171,6 +171,14 @@ Convertissez images, PDF, fichiers Word, Excel et PowerPoint, vidéos, musique, 
 
 ***
 
+### Brows3
+
+{% embed url="https://www.brows3.app" %}
+
+Un client open-source cross plaform, et qui dispose d'une version Linux
+
+***
+
 ## Multimédia
 
 ### VLC Media Player

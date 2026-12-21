@@ -38,7 +38,7 @@ git config --global --unset help.autocorrect
 
 ***
 
-## GitHub CLI
+## GitHub
 
 {% embed url="https://github.com/cli/cli/blob/trunk/docs/install_linux.md#fedora-centos-red-hat-enterprise-linux-dnf" %}
 
@@ -50,6 +50,21 @@ sudo dnf config-manager --add-repo https://cli.github.com/packages/rpm/gh-cli.re
 sudo dnf install gh
 sudo dnf update gh
 ```
+
+***
+
+## Codeberg / Forgejo
+
+{% embed url="https://codeberg.org/" %}
+
+{% embed url="https://forgejo.org/" %}
+
+`Codeberg` est une plateforme communautaire à but non lucratif de forge logicielle, opérée par `Codeberg e.V.` basée sur `Forgejo`**;** qui lui est le forge logicielle de forge `Git` auto‑hébergeable.\
+C'est donc **le même écosystème** et la même structure de référence, mais Codeberg reste un service/opération, tandis que Forgejo est un projet logiciel avec sa propre communauté et sa propre gouvernance
+
+**Codeberg.org** = l’instance publique
+
+**Forgejo** = le moteur logiciel
 
 ***
 

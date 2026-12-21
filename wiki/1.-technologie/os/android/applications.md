@@ -35,3 +35,11 @@ icon: mobile-screen-button
 ## Meteo
 
 {% embed url="https://github.com/bmaroti9/Overmorrow" %}
+
+***
+
+## Messagerie (MESH)
+
+{% embed url="https://bitchat.free/" %}
+
+{% embed url="https://briarproject.org/" %}
