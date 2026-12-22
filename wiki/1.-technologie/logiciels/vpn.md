@@ -1,8 +1,61 @@
 ---
+description: Quelques informations sur ProtonVPN
 icon: shield-check
 ---
 
 # VPN
+
+## ProtonVPN
+
+### Hébergeurs partenaires
+
+{% hint style="info" %}
+Notes : **Il n'existe pas de liste officielle complète.** Proton ne publie pas l'inventaire de ses hébergeurs partenaires
+{% endhint %}
+
+Parfois, quand vous êtes connecté sur ProtonPVN, mais le point de sortie n'a pas ce nom. C'est normal, nous vous inquietez pas. Les éditeurs de solutions de VPNs utilisent des hébergeurs partenaires. La liste ci dessous est une reconstitution d'observation des plages d'IP utilisées _par les serveurs Proton_ (analyses ASN, type Netify ou ipinfo).&#x20;
+
+#### Principaux
+
+* **M247 / M247 Europe SRL** (`AS9009`, Roumanie) — le plus gros contributeur, présent dans la plupart des pays.
+* **Datacamp Limited** (`AS212238` / `AS60068`, lié à CDN77, UK) — deuxième gros contributeur.
+* **Proton AG** (`AS209103`, `AS208172`, `AS199218`) — infrastructure propre, notamment les nœuds Secure Core en Suisse, Islande et Suède.
+
+#### Régionaux&#x20;
+
+Bahnhof (Suède), Farice (Islande), Worldstream et NovoServe et NForce (Pays-Bas), servers.com (Luxembourg), xTom (Japon), EstNoc, HostRoyale, Packet Exchange (Irlande), Amanah Tech (Canada), GTHost et Limestone Networks (États-Unis), Latitude.sh / Maxihost (Mexique), Host Universal (Singapour), BaCloud (Lituanie), Creanova (Finlande), AltusHost (Serbie), Keminet (Albanie), Interspace (Macédoine du Nord), Globalhost (Bosnie), Global Secure Layer (Nouvelle-Zélande), HostingInside (Taïwan), Bandwidth Technologies (UK), ainsi que quelques opérateurs locaux en Afrique, au Moyen-Orient et en Asie.
+
+{% hint style="info" %}
+Cette liste **évolue en permanence et n'est pas exhaustive** :) . \
+Un petit partenaire peut n'apparaître que sur un ou deux serveurs dans un pays donné.\
+Et disparaitre après quelque mois plus tard.
+{% endhint %}
+
+{% hint style="success" %}
+Pour identifier précisément l'hébergeur d'une connexion, vous pouvez prendre l'IP de sortie affichée par un test « what is my IP » et la passer dans une recherche ASN (bgp.he.net, ipinfo.io). Le champ « AS » vous donnera alors l'opérateur.
+{% endhint %}
+
+#### Marché&#x20;
+
+**Le marché est très concentré.** Une analyse portant sur 50 fournisseurs de VPN et 6 429 blocs `/24` a identifié 491 ASN distincts, mais les gros hébergeurs reviennent partout :
+
+| Hébergeur        | Part des blocs | Siège  |
+| ---------------- | -------------- | ------ |
+| DigitalOcean     | 4,5 %          | USA    |
+| CDN77 / Datacamp | 2,7 %          | UK     |
+| Vultr            | 2,3 %          | USA    |
+| Zenlayer         | 2,0 %          | USA    |
+| OVH              | 1,6 %          | France |
+
+M247 (AS9009) est de son côté décrit comme l'un des réseaux de sortie VPN les plus courants au monde, utilisé par Mullvad, NordVPN, Proton VPN, CyberGhost, hide.me, IVPN… Datacamp est aussi massivement présent chez ProtonVPN et d'autres.
+
+Cette concentration s'explique du fait que monter un réseau de serveurs dans 100+ pays demande des accords de colocation et du transit IP dans des dizaines de datacenters. Seuls quelques opérateurs comme M247, Datacamp/CDN77, Zenlayer, Vultr, OVH, DigitalOcean… disposent de cette couverture mondiale. Ils louent des racks, des serveurs ou de l'espace d'adressage à des marques qui n'ont pas d'infrastructure propre. Louer est plus rapide et moins cher qu'être propriétaire partout.
+
+Quelques nuances néanmoins. Plusieurs éditeurs possèdent leur propre infrastructure. Dans le cas de Proton, l'entreprise possède ses datacenters en Suisse (Lausanne, Attinghausen), et ses nœuds Secure Core en Suisse, Islande et Suède. Pour ses confrères comme Mullvad et NordVPN, ils exploitent aussi des serveurs colocalisés ou en propre, en plus de la capacité louée.&#x20;
+
+La bonne nouvelle pour l'anonymat c'eqt que votre adresse IP de sortie est partagée avec des milliers d'autres utilisateurs et plusieurs marques, ce qui dilue l'attribution. Le revers de la médaille c'est la réputation des IP (puisque elle sont partagées aussi). D'où les CAPTCHA et blocages fréquents sur les IP M247/Datacamp, et le fait que ces plages soient classées « VPN/hosting » par les services de détection. Le jeu du chat de la souris continue de plus belle.
+
+***
 
 ## ProtonVPN x NextDNS
 
