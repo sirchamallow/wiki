@@ -72,11 +72,11 @@ Red Flag Domains publie quotidiennement une nouvelle liste de noms de domaine, p
 
 {% embed url="https://vigi.domains/fr/" %}
 
-Outil de surveillance de gestion de nom de domaines (typosquatting etc.)
+Vigidomaine : Outil de **surveillance** de gestion de nom de domaines (typosquatting etc.)
 
 {% embed url="https://domain-locker.com/" %}
 
-Solution open-source de gestion de nom de domaines
+Domain-Locler : Solution open-source de **gestion** de nom de domaines
 
 {% embed url="https://github.com/toborrm9/malicious_extension_sentry" %}
 
@@ -84,7 +84,11 @@ MalExt : une liste open source avec près de 7 000 extensions Chrome malveillant
 
 {% embed url="https://www.kqlsearch.com" %}
 
-Un moteur de recherche de requêtes KQL pour Microsoft Security Endpoint (MDE)
+KQL Search : in moteur de recherche de requêtes KQL pour Microsoft Security Endpoint (MDE)
+
+{% embed url="https://github.com/jlruedab/clifr" %}
+
+**clifr** enregistre en continu ce qui se passe sur un serveur Linux&#x20;(Processus, connexions réseau, fichiers ouverts).&#x20;Il les garde 72 heures par défaut.
 
 ***
 

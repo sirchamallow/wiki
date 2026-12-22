@@ -55,6 +55,20 @@ Une application permettant de convertir automatiquement vos Figma en code
 
 ***
 
+## Multimodèle
+
+### OpenRouter
+
+{% embed url="https://openrouter.ai/" %}
+
+OpenRouter est maintenant la propriété de Stripe depuis Aout 2026
+
+{% embed url="https://www.litellm.ai/" %}
+
+LiteLLM est l'alternative open-source à OpenRouter
+
+***
+
 ## Modèle
 
 ### Amérique du Nord
