@@ -97,7 +97,7 @@ Vérifier le résultat avec `curl -s https://test.nextdns.io | jq`
 
 C'est la seule plateforme où le champ DNS personnalisé de Proton VPN n'accepte que l'**IPv4**, ce qui impose la liaison d'IP.
 
-1. **Réglages → Connexion → DNS personnalisé** : ajoute `45.90.28.192` et `45.90.30.192` (tes IPv4 dédiées).
+1. **Réglages → Connexion → DNS personnalisé** : ajoute `45.90.xx.xxx` et `45.90.xx.xxx` (tes IPv4 dédiées).
 2. Accepter l'avertissement NetShield
 3. Vérifier que le protocole est **WireGuard**
 4. **Automatiser la liaison d'IP** avec l'app `Raccourcis`, puisque sans IP dédiée côté Proton, l'IP de sortie change à chaque reconnexion ou changement de serveur :
