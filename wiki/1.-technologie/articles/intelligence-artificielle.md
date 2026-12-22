@@ -45,6 +45,10 @@ Une application permettant de convertir automatiquement vos Figma en code
 
 {% embed url="https://www.cursor.com" %}
 
+{% hint style="info" %}
+Cursor à été [racheter par SpaceX en Juin 2026](https://next.ink/242609/dans-la-foulee-de-son-ipo-spacex-rachete-cursor-et-ses-modeles-dedies-aux-developpeurs/)
+{% endhint %}
+
 ***
 
 ## Moteur de recherche
@@ -55,13 +59,27 @@ Une application permettant de convertir automatiquement vos Figma en code
 
 ***
 
-## Multimodèle
+## Gateway
 
 ### OpenRouter
 
 {% embed url="https://openrouter.ai/" %}
 
-OpenRouter est maintenant la propriété de Stripe depuis Aout 2026
+{% hint style="info" %}
+OpenRouter est maintenant [la propriété de Stripe depuis Aout 2026](https://stripe.com/fr/newsroom/news/stripe-agrees-to-acquire-openrouter)
+{% endhint %}
+
+### EdenAI
+
+{% embed url="https://www.edenai.co/fr" %}
+
+{% hint style="info" %}
+Un acteur Français (from Lyon!). [Les données sont cryptées en transit (TLS 1.2 minimum) et au repos (AES-256, AWS KMS)](https://trust.edenai.co/) **hébergées sur AWS dans** la région UE (Paris).
+{% endhint %}
+
+J'ai mis un acteur français dans la liste (il existe plein d'autres dans le domaine), mais celui-ci est très complet, et réactif sur les nouveautés. Je mettrai juste un bémol pour l'hébergement sur AWS. Si un jour, ils basculent sur Upsun, OVH, Scalingo, Clever Cloud
+
+### LiteLLM
 
 {% embed url="https://www.litellm.ai/" %}
 
