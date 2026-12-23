@@ -129,6 +129,14 @@ LiteLLM est l'alternative open-source à OpenRouter
 
 {% embed url="https://ente.com/ensu/" %}
 
+{% embed url="https://comfy.org" %}
+
+{% embed url="https://locallyuncensored.com" %}
+
+{% embed url="https://0xcodila.com/uncensored-ai/" %}
+
+{% embed url="https://github.com/guaardvark/guaardvark/" %}
+
 ***
 
 ## Vocale
@@ -151,7 +159,15 @@ LiteLLM est l'alternative open-source à OpenRouter
 
 ***
 
-### Actualités
+## Image
+
+Outils IA d'édition d'images en local
+
+{% embed url="https://upscayl.org" %}
+
+{% embed url="https://diffusionbee.com" %}
+
+## Actualités
 
 Pour s'informer, faire de la veille sur le sujet
 
