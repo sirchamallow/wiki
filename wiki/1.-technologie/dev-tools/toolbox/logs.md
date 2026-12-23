@@ -1,12 +1,11 @@
 ---
+description: Pour vos logs, je vous conseil 3 outils open-source développer par Grafana.
 icon: block-quote
 ---
 
 # Logs
 
-Pour vos logs, je vous conseil 3 outils open-source développer par Grafana.
-
-Voici le fonctionnement attendu :&#x20;
+## Fonctionnement attendu&#x20;
 
 Vos Serveurs / vos applis --> Alloy (collecte) --> Loki (stockage logs) --> Grafana (visualisation)
 

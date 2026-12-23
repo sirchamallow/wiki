@@ -1,5 +1,7 @@
 ---
-description: Dans le monde merveilleux de Tchoupi ou tout le monde se fout sur la gueule
+description: >-
+  Des outils open-source pour les équipes du monde merveilleux de Tchoupi ou
+  tout le monde se fout sur la gueule
 icon: campfire
 ---
 
@@ -7,13 +9,19 @@ icon: campfire
 
 ## Gestionnaire de mot de Passe
 
-Voir page Wiki [gestionnaire-mot-de-passe.md](gestionnaire-mot-de-passe.md "mention")
+Voir page Wiki [gestionnaire-mot-de-passe.md](toolbox/gestionnaire-mot-de-passe.md "mention")
 
-## Gestionnaire de fichiers
-
-Alternative à Google Drive, icloud
+## Stockage
 
 {% embed url="https://peergos.org/" %}
+
+Peergos est une plateforme décentralisé et open-source de stockage, de partage et de synchronisation de fichiers, conçu comme une alternative à Google Drive ou Dropbox. Le chiffrement est intégral (Zero-Knowledge)
+
+## Partage de (gros) fichiers
+
+{% embed url="https://erugo.app/" %}
+
+Erugo est une plateforme open-source de partage de fichiers, à héberger sur votre serveur. Vous déposez vos fichiers, Erugo génère un lien ou l'envoie par e-mail, et le partage expire tout seul.
 
 ## Gestion de Projet
 
@@ -71,3 +79,5 @@ Connectez CalDAV, Google Agenda, Microsoft 365 ou Exchange. Proposez à vos invi
 ## Wiki
 
 {% embed url="https://xwiki.com/fr" %}
+
+XWiki est un wiki **open source**, dev par un éditeur français. Le côté intéressant est sa capacité de personnalisation poussée pour les entreprises. Il se positionne comme l'une des alternatives les plus complètes aux solutions propriétaires comme Confluence ou Notion

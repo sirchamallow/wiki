@@ -126,7 +126,7 @@ HTTP Observatory fournit des informations efficaces en matière de sécurité, g
 
 {% embed url="https://configurator.tlsref.org/" %}
 
-<figure><img src="../../.gitbook/assets/Capture d’écran du 2024-01-10 17-31-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/Capture d’écran du 2024-01-10 17-31-03.png" alt=""><figcaption></figcaption></figure>
 
 **TLS Configurator (anciennement connu sous le nom de Mozilla SSL Configuration Generator)** est un outil gratuit de la fondation Mozilla qui permet de générer des configurations SSL/TLS sécurisées pour des serveurs web.
 
