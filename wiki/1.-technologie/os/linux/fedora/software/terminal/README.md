@@ -636,3 +636,11 @@ La plupart des journaux de logs ne sont pas colorés. C'est regrettable, voire i
 En alternative il existe aussi The Logfile Navigator
 
 {% embed url="https://lnav.org/" %}
+
+***
+
+## dbllab
+
+{% embed url="https://dblab.app" %}
+
+Un client pour db écrit en Go, pour éditer des base de données PostgreSQL, MySQL, SQLite3, Oracle et SQL Server depuis votre terminal. La vie est trop courte
