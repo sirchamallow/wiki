@@ -88,9 +88,9 @@ Permets de redimensionner les fenêtres de manière appropriée.
 
 {% embed url="https://macpaw.com/fr/cleanmymac" %}
 
-Supprimez des tonnes de fichiers inutiles ou malveillants, et accélérez et organisez votre Mac.
+Supprimez des tonnes de fichiers inutiles ou malveillants, et accélérez et organisez votre Mac. CleanMyMac X regroupe plus de 30 outils conçus pour vous aider à résoudre les problèmes courants sur Mac. Il vous permet de gérer votre espace de stockage et vos applications, et de surveiller la santé de votre ordinateur.
 
-CleanMyMac X regroupe plus de 30 outils conçus pour vous aider à résoudre les problèmes courants sur Mac. Il vous permet de gérer votre espace de stockage et vos applications, et de surveiller la santé de votre ordinateur.
+Si vos poches sont troués, et que la licence est trop cher pour vous, alors regardez du côté de **Mole**
 
 ***
 
@@ -127,8 +127,6 @@ Personnaliser l'espace des icônes présent dans votre barre de menu.
 Très pratique si vous avez beaucoup d'extensions ou un MacBook avec un notch
 
 {% embed url="https://github.com/sindresorhus/menu-bar-spacing-meta/releases" %}
-
-{% embed url="https://sindresorhus.com/menu-bar-spacing" %}
 
 ***
 
@@ -202,15 +200,13 @@ Maccy est un gestionnaire de presse-papiers destiné écrit en **Swift**.
 
 **Nping,** un outil de ping développé en Rust. Il prend en charge le ping simultané pour plusieurs adresses, l'affichage de graphiques visuels, les mises à jour de données en temps réel et d'autres fonctionnalités.
 
-#### Installation via HomeBrew
-
 ```bash
 brew tap hanshuaikang/nping # Installer 
 brew install nping          # Installer nping
 nping --help                # Aide
 ```
 
-#### Usage
+**Usage**
 
 ```bash
 # 🏎 Nping mean NB Ping, A Ping Tool in Rust with Real-Time Data and Visualizations
@@ -300,3 +296,10 @@ MacDisk est une application native macOS 26+ qui monte les volumes **Classic HFS
 En cas blocage, vous pouvez [consulter le billet de blog](https://www.journaldulapin.com/2026/12/09/macdisk-hfs-macos-27/) du Journal du Lapin
 {% endhint %}
 
+***
+
+## UTM
+
+{% embed url="https://getutm.app/" %}
+
+Amusez-vous à faire des VM à gogos en toute simplicité
