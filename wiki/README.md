@@ -34,9 +34,9 @@ layout:
 
 
 {% hint style="warning" %}
-Update 26/11 : Le wiki continue sa phase de refonte (structure & contenu).
+Update 28/12 : Le wiki continue sa phase de refonte (structure & contenu).
 
-La newsletter reprendra peut-être. Je réfléchit à façon plus rapide pour écrire/publier/diffuser
+J'hésite toujours à reprendre la publication d'un newsletter, si celle-ci est automatisée, ça sera moins chronophage pour moi, mais ressemblera à toutes les autres. Donc, je réfléchir encore :D&#x20;
 {% endhint %}
 
 ## Qui suis-je ?
@@ -47,7 +47,7 @@ Je m'appelle Pierre LEMASSON, développeur web passionné par les nouvelles tech
 
 ## À propos de ce Wiki
 
-Ce wiki est propulsé par _**Gitbook**_, une plateforme moderne et intuitive pour la création et le partage de documentation. Pour assurer la pérennité et la sauvegarde de mes contenus, j'ai également mis en place [un backup automatique sur GitHub](https://github.com/sirchamallow).
+Ce wiki est propulsé par _**Gitbook**_, une plateforme moderne et intuitive pour la création et le partage de documentation. Pour assurer la pérennité et la sauvegarde de mes contenus, j'ai également mis en place [un backup automatique sur GitHub](https://github.com/sirchamallow). La mise en forme et son contenu est éclectique.
 
 ### Contenu du Wiki
 
@@ -58,8 +58,9 @@ Vous trouverez ici :
 * Mes réflexions sur l'évolution du numérique
 * Des ressources utiles pour les développeurs
 * Des articles techniques sur le développement web
+* Des articles en provenance de mes blogs
 
-🔎  N'hésitez pas à explorer les différentes sections et à utiliser la fonction de recherche pour trouver des informations spécifiques.
+🔎  N'hésitez pas à explorer les différentes sections et à utiliser la fonction de recherche pour trouver des informations spécifiques.&#x20;
 
 ***
 
