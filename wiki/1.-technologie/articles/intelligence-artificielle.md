@@ -51,6 +51,14 @@ Cursor à été [racheter par SpaceX en Juin 2026](https://next.ink/242609/dans-
 
 ***
 
+## GPUaaS
+
+{% embed url="https://www.runpod.io/" %}
+
+{% embed url="https://vast.ai/" %}
+
+{% embed url="https://lambda.com/" %}
+
 ## Moteur de recherche
 
 ### Perplexity
