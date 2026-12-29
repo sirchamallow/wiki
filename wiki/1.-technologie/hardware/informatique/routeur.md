@@ -10,6 +10,8 @@ icon: router
 
 {% embed url="https://www.gl-inet.com/" %}
 
+{% embed url="https://www.teltonika-networks.com/products" %}
+
 {% embed url="https://www.cisco.com/site/fr/fr/products/networking/sdwan-routers/index.html" %}
 
 {% embed url="https://ui.com/" %}
