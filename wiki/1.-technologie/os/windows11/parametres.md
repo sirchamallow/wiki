@@ -10,86 +10,11 @@ icon: gear-code
 * `Win + R` → exécuter les liens directs
 * Invite de commandes (terminal)
 
-### Liste des commandes (MS-Settings) pour ouvrir paramètres de Windows 10/11 <a href="#h-liste-des-commandes-ms-settings-pour-ouvrir-parametres-de-windows-10-11" id="h-liste-des-commandes-ms-settings-pour-ouvrir-parametres-de-windows-10-11"></a>
+## Liste des commandes MS-Settings <a href="#h-liste-des-commandes-ms-settings-pour-ouvrir-parametres-de-windows-10-11" id="h-liste-des-commandes-ms-settings-pour-ouvrir-parametres-de-windows-10-11"></a>
 
-| Catégorie         | Page des paramètres            | Commande URI                                   |
-| ----------------- | ------------------------------ | ---------------------------------------------- |
-| Général           | Page d’accueil des paramètres  | ms-settings:                                   |
-| Système           | Affichage                      | ms-settings:display                            |
-| Système           | Eclairage nocturne             | ms-settings:nightlight                         |
-| Système           | Mise à l’échelle avancée       | ms-settings:display-advanced                   |
-| Système           | Affichage sans fil             | ms-settings-connectabledevices:devicediscovery |
-| Système           | Paramètres GPU                 | ms-settings:display-advancedgraphics           |
-| Système           | Son                            | ms-settings:sound                              |
-| Système           | Appareils audio                | ms-settings:sound-devices                      |
-| Système           | Volume des applications        | ms-settings:apps-volume                        |
-| Système           | Notifications & actions        | ms-settings:notifications                      |
-| Système           | Assistant de concentration     | ms-settings:quiethours                         |
-| Système           | Alimentation & veille          | ms-settings:powersleep                         |
-| Système           | Batterie                       | ms-settings:batterysaver                       |
-| Système           | Economiseur de batterie        | ms-settings:batterysaver-settings              |
-| Système           | Stockage                       | ms-settings:storagesense                       |
-| Système           | Assistant de stockage          | ms-settings:storagepolicies                    |
-| Système           | Emplacement nouveau contenu    | ms-settings:savelocations                      |
-| Système           | Mode tablette                  | ms-settings:tabletmode                         |
-| Système           | Multitâches                    | ms-settings:multitasking                       |
-| Système           | Projection PC                  | ms-settings:project                            |
-| Système           | Presse-papiers                 | ms-settings:clipboard                          |
-| Système           | Bureau à distance              | ms-settings:remotedesktop                      |
-| Système           | Chiffrement                    | ms-settings:deviceencryption                   |
-| Système           | À propos                       | ms-settings:about                              |
-| Périphériques     | Bluetooth                      | ms-settings:bluetooth                          |
-| Périphériques     | Imprimantes                    | ms-settings:printers                           |
-| Périphériques     | Souris                         | ms-settings:mousetouchpad                      |
-| Périphériques     | Touchpad                       | ms-settings:devices-touchpad                   |
-| Périphériques     | Saisie                         | ms-settings:typing                             |
-| Périphériques     | Stylet                         | ms-settings:pen                                |
-| Périphériques     | AutoPlay                       | ms-settings:autoplay                           |
-| Périphériques     | USB                            | ms-settings:usb                                |
-| Téléphone         | Téléphone mobile               | ms-settings:mobile-devices                     |
-| Réseau & Internet | Réseau                         | ms-settings:network                            |
-| Réseau & Internet | Statut                         | ms-settings:network-status                     |
-| Réseau & Internet | Utilisation des données        | ms-settings:datausage                          |
-| Réseau & Internet | Wi-Fi                          | ms-settings:network-wifi                       |
-| Réseau & Internet | Ethernet                       | ms-settings:network-ethernet                   |
-| Réseau & Internet | VPN                            | ms-settings:network-vpn                        |
-| Réseau & Internet | Mode avion                     | ms-settings:network-airplanemode               |
-| Réseau & Internet | Hotspot mobile                 | ms-settings:network-mobilehotspot              |
-| Réseau & Internet | Proxy                          | ms-settings:network-proxy                      |
-| Personnalisation  | Personnalisation               | ms-settings:personalization                    |
-| Personnalisation  | Arrière-plan                   | ms-settings:personalization-background         |
-| Personnalisation  | Couleurs                       | ms-settings:personalization-colors             |
-| Personnalisation  | Écran verrouillage             | ms-settings:lockscreen                         |
-| Personnalisation  | Thèmes                         | ms-settings:themes                             |
-| Personnalisation  | Polices                        | ms-settings:fonts                              |
-| Personnalisation  | Menu démarrer                  | ms-settings:personalization-start              |
-| Personnalisation  | Barre des tâches               | ms-settings:taskbar                            |
-| Applications      | Applications & fonctionnalités | ms-settings:appsfeatures                       |
-| Applications      | Fonctions facultatives         | ms-settings:optionalfeatures                   |
-| Applications      | Applications par défaut        | ms-settings:defaultapps                        |
-| Applications      | Applications au démarrage      | ms-settings:startupapps                        |
-| Comptes           | Vos informations               | ms-settings:yourinfo                           |
-| Comptes           | Email & comptes                | ms-settings:emailandaccounts                   |
-| Comptes           | Options de connexion           | ms-settings:signinoptions                      |
-| Comptes           | Accès pro ou scolaire          | ms-settings:workplace                          |
-| Comptes           | Autres utilisateurs            | ms-settings:otherusers                         |
-| Date & langue     | Date & heure                   | ms-settings:dateandtime                        |
-| Date & langue     | Langue & région                | ms-settings:regionlanguage                     |
-| Accessibilité     | Affichage                      | ms-settings:easeofaccess-display               |
-| Accessibilité     | Loupe                          | ms-settings:easeofaccess-magnifier             |
-| Accessibilité     | Narrateur                      | ms-settings:easeofaccess-narrator              |
-| Confidentialité   | Confidentialité                | ms-settings:privacy                            |
-| Confidentialité   | Microphone                     | ms-settings:privacy-microphone                 |
-| Confidentialité   | Caméra                         | ms-settings:privacy-webcam                     |
-| Windows Update    | Windows Update                 | ms-settings:windowsupdate                      |
-| Windows Update    | Historique MAJ                 | ms-settings:windowsupdate-history              |
-| Windows Update    | Options avancées               | ms-settings:windowsupdate-options              |
-| Sécurité          | Sécurité Windows               | ms-settings:windowsdefender                    |
-| Sauvegarde        | Sauvegarde                     | ms-settings:backup                             |
-| Dépannage         | Dépannage                      | ms-settings:troubleshoot                       |
-| Système           | Récupération                   | ms-settings:recovery                           |
-| Système           | Activation                     | ms-settings:activation                         |
-| Développeur       | Options développeurs           | ms-settings:developers                         |
+Liste des commandes (MS-Settings) pour ouvrir paramètres de Windows 10/11
+
+<table><thead><tr><th width="165">Catégorie</th><th width="268">Page des paramètres</th><th>Commande URI</th></tr></thead><tbody><tr><td>Général</td><td>Page d’accueil des paramètres</td><td>ms-settings:</td></tr><tr><td>Système</td><td>Affichage</td><td>ms-settings:display</td></tr><tr><td>Système</td><td>Eclairage nocturne</td><td>ms-settings:nightlight</td></tr><tr><td>Système</td><td>Mise à l’échelle avancée</td><td>ms-settings:display-advanced</td></tr><tr><td>Système</td><td>Affichage sans fil</td><td>ms-settings-connectabledevices:devicediscovery</td></tr><tr><td>Système</td><td>Paramètres GPU</td><td>ms-settings:display-advancedgraphics</td></tr><tr><td>Système</td><td>Son</td><td>ms-settings:sound</td></tr><tr><td>Système</td><td>Appareils audio</td><td>ms-settings:sound-devices</td></tr><tr><td>Système</td><td>Volume des applications</td><td>ms-settings:apps-volume</td></tr><tr><td>Système</td><td>Notifications &#x26; actions</td><td>ms-settings:notifications</td></tr><tr><td>Système</td><td>Assistant de concentration</td><td>ms-settings:quiethours</td></tr><tr><td>Système</td><td>Alimentation &#x26; veille</td><td>ms-settings:powersleep</td></tr><tr><td>Système</td><td>Batterie</td><td>ms-settings:batterysaver</td></tr><tr><td>Système</td><td>Economiseur de batterie</td><td>ms-settings:batterysaver-settings</td></tr><tr><td>Système</td><td>Stockage</td><td>ms-settings:storagesense</td></tr><tr><td>Système</td><td>Assistant de stockage</td><td>ms-settings:storagepolicies</td></tr><tr><td>Système</td><td>Emplacement nouveau contenu</td><td>ms-settings:savelocations</td></tr><tr><td>Système</td><td>Mode tablette</td><td>ms-settings:tabletmode</td></tr><tr><td>Système</td><td>Multitâches</td><td>ms-settings:multitasking</td></tr><tr><td>Système</td><td>Projection PC</td><td>ms-settings:project</td></tr><tr><td>Système</td><td>Presse-papiers</td><td>ms-settings:clipboard</td></tr><tr><td>Système</td><td>Bureau à distance</td><td>ms-settings:remotedesktop</td></tr><tr><td>Système</td><td>Chiffrement</td><td>ms-settings:deviceencryption</td></tr><tr><td>Système</td><td>À propos</td><td>ms-settings:about</td></tr><tr><td>Périphériques</td><td>Bluetooth</td><td>ms-settings:bluetooth</td></tr><tr><td>Périphériques</td><td>Imprimantes</td><td>ms-settings:printers</td></tr><tr><td>Périphériques</td><td>Souris</td><td>ms-settings:mousetouchpad</td></tr><tr><td>Périphériques</td><td>Touchpad</td><td>ms-settings:devices-touchpad</td></tr><tr><td>Périphériques</td><td>Saisie</td><td>ms-settings:typing</td></tr><tr><td>Périphériques</td><td>Stylet</td><td>ms-settings:pen</td></tr><tr><td>Périphériques</td><td>AutoPlay</td><td>ms-settings:autoplay</td></tr><tr><td>Périphériques</td><td>USB</td><td>ms-settings:usb</td></tr><tr><td>Téléphone</td><td>Téléphone mobile</td><td>ms-settings:mobile-devices</td></tr><tr><td>Réseau &#x26; Internet</td><td>Réseau</td><td>ms-settings:network</td></tr><tr><td>Réseau &#x26; Internet</td><td>Statut</td><td>ms-settings:network-status</td></tr><tr><td>Réseau &#x26; Internet</td><td>Utilisation des données</td><td>ms-settings:datausage</td></tr><tr><td>Réseau &#x26; Internet</td><td>Wi-Fi</td><td>ms-settings:network-wifi</td></tr><tr><td>Réseau &#x26; Internet</td><td>Ethernet</td><td>ms-settings:network-ethernet</td></tr><tr><td>Réseau &#x26; Internet</td><td>VPN</td><td>ms-settings:network-vpn</td></tr><tr><td>Réseau &#x26; Internet</td><td>Mode avion</td><td>ms-settings:network-airplanemode</td></tr><tr><td>Réseau &#x26; Internet</td><td>Hotspot mobile</td><td>ms-settings:network-mobilehotspot</td></tr><tr><td>Réseau &#x26; Internet</td><td>Proxy</td><td>ms-settings:network-proxy</td></tr><tr><td>Personnalisation</td><td>Personnalisation</td><td>ms-settings:personalization</td></tr><tr><td>Personnalisation</td><td>Arrière-plan</td><td>ms-settings:personalization-background</td></tr><tr><td>Personnalisation</td><td>Couleurs</td><td>ms-settings:personalization-colors</td></tr><tr><td>Personnalisation</td><td>Écran verrouillage</td><td>ms-settings:lockscreen</td></tr><tr><td>Personnalisation</td><td>Thèmes</td><td>ms-settings:themes</td></tr><tr><td>Personnalisation</td><td>Polices</td><td>ms-settings:fonts</td></tr><tr><td>Personnalisation</td><td>Menu démarrer</td><td>ms-settings:personalization-start</td></tr><tr><td>Personnalisation</td><td>Barre des tâches</td><td>ms-settings:taskbar</td></tr><tr><td>Applications</td><td>Applications &#x26; fonctionnalités</td><td>ms-settings:appsfeatures</td></tr><tr><td>Applications</td><td>Fonctions facultatives</td><td>ms-settings:optionalfeatures</td></tr><tr><td>Applications</td><td>Applications par défaut</td><td>ms-settings:defaultapps</td></tr><tr><td>Applications</td><td>Applications au démarrage</td><td>ms-settings:startupapps</td></tr><tr><td>Comptes</td><td>Vos informations</td><td>ms-settings:yourinfo</td></tr><tr><td>Comptes</td><td>Email &#x26; comptes</td><td>ms-settings:emailandaccounts</td></tr><tr><td>Comptes</td><td>Options de connexion</td><td>ms-settings:signinoptions</td></tr><tr><td>Comptes</td><td>Accès pro ou scolaire</td><td>ms-settings:workplace</td></tr><tr><td>Comptes</td><td>Autres utilisateurs</td><td>ms-settings:otherusers</td></tr><tr><td>Date &#x26; langue</td><td>Date &#x26; heure</td><td>ms-settings:dateandtime</td></tr><tr><td>Date &#x26; langue</td><td>Langue &#x26; région</td><td>ms-settings:regionlanguage</td></tr><tr><td>Accessibilité</td><td>Affichage</td><td>ms-settings:easeofaccess-display</td></tr><tr><td>Accessibilité</td><td>Loupe</td><td>ms-settings:easeofaccess-magnifier</td></tr><tr><td>Accessibilité</td><td>Narrateur</td><td>ms-settings:easeofaccess-narrator</td></tr><tr><td>Confidentialité</td><td>Confidentialité</td><td>ms-settings:privacy</td></tr><tr><td>Confidentialité</td><td>Microphone</td><td>ms-settings:privacy-microphone</td></tr><tr><td>Confidentialité</td><td>Caméra</td><td>ms-settings:privacy-webcam</td></tr><tr><td>Windows Update</td><td>Windows Update</td><td>ms-settings:windowsupdate</td></tr><tr><td>Windows Update</td><td>Historique MAJ</td><td>ms-settings:windowsupdate-history</td></tr><tr><td>Windows Update</td><td>Options avancées</td><td>ms-settings:windowsupdate-options</td></tr><tr><td>Sécurité</td><td>Sécurité Windows</td><td>ms-settings:windowsdefender</td></tr><tr><td>Sauvegarde</td><td>Sauvegarde</td><td>ms-settings:backup</td></tr><tr><td>Dépannage</td><td>Dépannage</td><td>ms-settings:troubleshoot</td></tr><tr><td>Système</td><td>Récupération</td><td>ms-settings:recovery</td></tr><tr><td>Système</td><td>Activation</td><td>ms-settings:activation</td></tr><tr><td>Développeur</td><td>Options développeurs</td><td>ms-settings:developers</td></tr></tbody></table>
 
 Source : [https://www.malekal.com/liste-commandes-ms-settings-ouvrir-parametres-de-windows-10-11/](https://www.malekal.com/liste-commandes-ms-settings-ouvrir-parametres-de-windows-10-11/)
 

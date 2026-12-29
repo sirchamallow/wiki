@@ -189,6 +189,24 @@ Une fois que vous avez effectué ces manipulations, l’horloge de Windows 11 af
 
 ***
 
+### Désactiver l'hibernation
+
+L’hibernation (ou veille prolongée) est un mode entre la veille et l’extinction du PC. Le contenu de la mémoire vive (la RAM) est mis dans un fichier « hiberfile » sur le disque avant de mettre l’ordinateur hors-tension. Cela peut s'avérer utile dans certains cas, mais si vous ne l’utilisez pas, penser à désactiver cette option (qui est activer par défaut).&#x20;
+
+Lancer le terminal en tant qu’**administrateur** et tapez :
+
+```bash
+powercfg.exe /hibernate off
+```
+
+Par défaut, si la commande réussit, Windows **n'affiche aucun message** et passe simplement à la ligne suivante. Pour vérifier que la mise en veille prolongée a bien été désactivée, tapez cette seconde commande
+
+```bash
+powercfg /a
+```
+
+***
+
 ### Définir manuellement la mémoire virtuelle
 
 Par défaut la gestion de la mémoire vive est gérer par Windows :/
