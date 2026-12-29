@@ -31,14 +31,6 @@ layout:
 
 # Bienvenue
 
-
-
-{% hint style="warning" %}
-Update 28/12 : Le wiki continue sa phase de refonte (structure & contenu).
-
-J'hésite toujours à reprendre la publication d'un newsletter, si celle-ci est automatisée, ça sera moins chronophage pour moi, mais ressemblera à toutes les autres. Donc, je réfléchir encore :D&#x20;
-{% endhint %}
-
 ## Qui suis-je ?
 
 Je m'appelle Pierre LEMASSON, développeur web passionné par les nouvelles technologies et la veille technologique. Ce wiki est mon espace personnel où je partage mes connaissances, réflexions et découvertes dans le domaine du développement web et des technologies émergentes.
