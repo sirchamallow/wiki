@@ -167,6 +167,7 @@
       * [9.9.9.9 (Quad9)](1.-technologie/articles/dns/9.9.9.9.md)
       * [1.1.1.1 (Cloudfare)](1.-technologie/articles/dns/1.1.1.1.md)
       * [8.8.8.8 (Google)](1.-technologie/articles/dns/8.8.8.8.md)
+    * [Fuite de données](1.-technologie/articles/fuite-de-donnees.md)
     * [Git](1.-technologie/articles/git/README.md)
       * [🔗 Construire des logiciels, ensemble, avec Git](1.-technologie/articles/git/build-with-git.md)
       * [Git Astuces](1.-technologie/articles/git/git-astuces.md)
