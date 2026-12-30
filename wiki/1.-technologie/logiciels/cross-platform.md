@@ -1,5 +1,5 @@
 ---
-description: Liste de logiciels cross platform (Windows / Linux / Max) utiles au quotidien
+description: Liste de logiciels cross platform (Windows / Linux / Mac) utiles au quotidien
 icon: arrows-cross
 layout:
   width: default
