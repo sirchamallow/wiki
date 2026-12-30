@@ -33,13 +33,13 @@ layout:
 
 ## Qui suis-je ?
 
-Je m'appelle Pierre LEMASSON, développeur web passionné par les nouvelles technologies et la veille technologique. Ce wiki est mon espace personnel où je partage mes connaissances, réflexions et découvertes dans le domaine du développement web et des technologies émergentes.
+Je m'appelle **Pierre LEMASSON**, développeur web & technincien support passionné par les nouvelles technologies et la veille technologique. Ce wiki est mon espace personnel où je partage mes connaissances, réflexions et découvertes dans le domaine du développement web et des technologies émergentes.
 
 ***
 
 ## À propos de ce Wiki
 
-Ce wiki est propulsé par _**Gitbook**_, une plateforme moderne et intuitive pour la création et le partage de documentation. Pour assurer la pérennité et la sauvegarde de mes contenus, j'ai également mis en place [un backup automatique sur GitHub](https://github.com/sirchamallow). La mise en forme et son contenu est éclectique.
+Ce wiki est propulsé par _**Gitbook**_, une plateforme moderne et intuitive pour la création et le partage de documentation. Pour assurer la pérennité et la sauvegarde de mes contenus, j'ai également mis en place [un backup automatique sur GitHub](https://github.com/sirchamallow).&#x20;
 
 ### Contenu du Wiki
 
@@ -54,11 +54,16 @@ Vous trouverez ici :
 
 🔎  N'hésitez pas à explorer les différentes sections et à utiliser la fonction de recherche pour trouver des informations spécifiques.&#x20;
 
+{% hint style="info" %}
+La mise en forme et son contenu est éclectique. C'est un wiki à mi-chemin entre un blog, un gestionnaire de favoris et un wiki plus tradionnel.
+{% endhint %}
+
 ***
 
 ## 📧  Me contacter
 
-Vous avez une question, une suggestion ou simplement envie d'échanger ? \
+Vous avez une question, une suggestion ou simplement envie d'échanger ?\
+\
 N'hésitez pas à me contacter :
 
 * **Email** : [pierre@lemasson.pm](mailto:pierre@lemasson.pm)
@@ -69,19 +74,7 @@ N'hésitez pas à me contacter :
 
 ## ⚖  Licence et utilisation
 
-Ce wiki est publié sous licence [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr) (**CC BY 4.0**). \
-Cela signifie que vous êtes libre de :
-
-* Partager : copier et redistribuer le contenu sous n'importe quel format
-* Adapter : remixer, transformer et créer à partir de ce contenu
-
-À condition de :
-
-* Créditer l'auteur (moi-même, Pierre LEMASSON)
-* Fournir un lien vers la licence
-* Indiquer si des modifications ont été effectuées
-
-N'hésitez pas à utiliser et partager le contenu de ce wiki, tout en respectant ces conditions.&#x20;
+Ce wiki est publié sous licence [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr) (**CC BY 4.0**).&#x20;
 
 ***
 
