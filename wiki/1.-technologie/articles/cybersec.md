@@ -144,6 +144,10 @@ Consulter les CVE par Flux RSS et le protocole MCP
 
 {% embed url="https://2fawebsites.github.io/" %}
 
+{% embed url="https://passkeys.dev" %}
+
+Implémenter WebAuthn et les passkeys pas à pas​
+
 ***
 
 ## Livres
