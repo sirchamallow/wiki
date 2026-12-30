@@ -10,6 +10,16 @@ icon: mobile-screen-button
 
 ***
 
+## Outils
+
+### PocketNT
+
+{% embed url="https://pocketnt.com/" %}
+
+Faites fonctionner un programme Windows sur Android, sans machine virtuelle
+
+***
+
 ## Clavier
 
 {% embed url="https://keyboard.futo.tech/" %}
