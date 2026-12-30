@@ -120,6 +120,8 @@ Consulter les CVE par Flux RSS et le protocole MCP
 
 {% embed url="https://www.sstic.org/" %}
 
+{% embed url="https://events.ccc.de/en/congress/" %}
+
 ***
 
 ## Communauté
