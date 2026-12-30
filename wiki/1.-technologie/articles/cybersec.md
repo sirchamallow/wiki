@@ -90,6 +90,10 @@ KQL Search : in moteur de recherche de requêtes KQL pour Microsoft Security End
 
 **clifr** enregistre en continu ce qui se passe sur un serveur Linux&#x20;(Processus, connexions réseau, fichiers ouverts).&#x20;Il les garde 72 heures par défaut.
 
+{% embed url="https://developer.mozilla.org/fr/docs/Web/Security" %}
+
+MDN mets à disposition des guides pour aider les développeur·euse·s web à comprendre comment protéger leurs sites web et leurs utilisateur·ice·s contre ces attaques.
+
 ***
 
 ### CVE
