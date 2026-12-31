@@ -273,3 +273,4 @@
     * [Accessoires](5.-loisirs/mobilite/accessoires.md)
   * [Sac à dos à roulette(s)](5.-loisirs/sac-a-dos-a-roulette-s.md)
   * [Vêtements UPF50](5.-loisirs/vetements-upf50.md)
+* [6. Economie](6.-economie.md)
